@@ -1,1 +1,2 @@
-# brian-astorga-zepeda.github.io
+<a href="resume/">Resume</a>
+<a href="gdd/">Game Design Document</a>
